@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.weavenest/weavenest",
+  "title": "Weavenest",
+  "description": "Search, read and write your Weavenest projects, folders and pages from Claude.",
+  "version": "1.0.0",
+  "websiteUrl": "https://weavenest.ai",
+  "icons": [
+    {
+      "src": "https://app.weavenest.ai/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.weavenest.ai/v1/mcp/protocol"
+    }
+  ]
+}

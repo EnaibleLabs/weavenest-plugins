@@ -1,0 +1,33 @@
+{
+  "name": "weavenest",
+  "displayName": "Weavenest",
+  "version": "0.1.0",
+  "description": "Connect Claude to your Weavenest projects: search and read pages, write decisions and changelogs back, and run Weavenest's AI actions on your own allowance.",
+  "author": {
+    "name": "Enaible Labs",
+    "email": "support@weavenest.ai"
+  },
+  "homepage": "https://weavenest.ai",
+  "repository": "https://github.com/EnaibleLabs/weavenest-plugins",
+  "license": "MIT",
+  "keywords": [
+    "weavenest",
+    "mcp",
+    "knowledge",
+    "projects",
+    "documentation",
+    "markdown",
+    "changelog"
+  ],
+  "mcpServers": {
+    "weavenest": {
+      "type": "http",
+      "url": "https://app.weavenest.ai/v1/mcp/protocol"
+    }
+  },
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://app.weavenest.ai/install/claude",
+  "supportUrl": "mailto:support@weavenest.ai",
+  "privacyPolicyUrl": "https://app.weavenest.ai/privacy",
+  "termsOfServiceUrl": "https://app.weavenest.ai/terms"
+}

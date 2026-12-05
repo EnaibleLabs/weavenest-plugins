@@ -1,0 +1,19 @@
+{
+  "name": "weavenest",
+  "owner": {
+    "name": "Enaible Labs",
+    "email": "support@weavenest.ai"
+  },
+  "metadata": {
+    "description": "Plugins that connect Claude to Weavenest, the project record builders keep."
+  },
+  "plugins": [
+    {
+      "name": "weavenest",
+      "source": "./plugins/weavenest",
+      "description": "Search, read and write your Weavenest projects from Claude, with a skill for working well in them and commands to capture decisions and keep a changelog.",
+      "category": "productivity",
+      "tags": ["weavenest", "knowledge", "projects", "documentation", "mcp"]
+    }
+  ]
+}
