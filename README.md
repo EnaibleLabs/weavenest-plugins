@@ -1,6 +1,6 @@
 # Weavenest for Claude
 
-![Weavenest](assets/weavenest-mark.svg)
+![Weavenest: your best thinking is scattered across chats, docs and tabs. Weavenest is the one place it returns to.](assets/weavenest-banner-1280x640.png)
 
 Weavenest is where a builder's project record lives: the specs, decisions and
 plans that outlast any single conversation. Projects hold folders, folders hold
